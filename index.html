@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <title>MeuBlog</title>
+</head>
+<body>
+    <header>
+        <div class="container-header">
+
+            <h1 class="logo">MeuBlog</h1>
+
+            <div class="menu-hamburguer" id="menu-toggle">
+                <span class="material-symbols-outlined">
+                    menu
+                </span>
+                <span class="material-symbols-outlined">
+                    close
+                </span>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#">Artigos</a></li>
+                    <li><a href="#">Sobre</a></li>
+                    <li><a href="#">Contato</a></li>
+                    <li>
+                        <span class="material-symbols-outlined">search</span>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="midia-social">
+                <img src="images/icon (1).png" alt="linkedIn">
+                <img src="images/icon (2).png" alt="Instagram">
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+        <div class="layout">
+
+            <article class="post">
+
+                <header class="post-header">
+                    <h1>Por que toda pequena empresa deveria ter um site?</h1>
+
+                    <div class="author">
+                        <img src="images/author.jfif" alt="imagem do autor">
+                        <div>
+                        <p>Débora</p>
+                        <span>16 de março · 5 min de leitura</span>
+                        </div>
+                    </div>
+                </header>
+
+                <img src="images/image2.webp" alt="Empreendedor usando laptop">
+
+                <section class="post-content">
+
+                    <h2>Mais credibilidade para o seu negócio</h2>
+                    <p>Um site funciona como a “casa digital” da sua empresa. Ele mostra que o negócio é sério, organizado e comprometido com seus clientes.</p>
+                    <p>Quando um consumidor encontra informações claras sobre a empresa, como serviços, localização, contato e depoimentos de clientes, a confiança na marca aumenta.</p>
+                    <p>Além disso, um site bem estruturado permite apresentar sua empresa de forma profissional, destacando diferenciais, valores e a história do negócio.</p>
+
+                    <h2>Sua empresa disponível 24 horas por dia</h2>
+                    <p>Diferente de uma loja física, um site funciona 24 horas por dia, sete dias por semana.
+                        Isso significa que potenciais clientes podem conhecer seus produtos ou serviços a qualquer momento, mesmo fora do horário comercial.</p>
+                    <p>
+                      Com um site, é possível disponibilizar informações importantes como catálogo de produtos, perguntas frequentes, formulário de contato e até mesmo sistemas de agendamento ou venda online.  
+                    </p>
+                    <h2>Mais chances de ser encontrado no Google</h2>
+                    <p>
+                        Ter um site também aumenta a visibilidade da empresa nos mecanismos de busca. 
+                        Quando alguém procura por serviços ou produtos relacionados ao seu negócio, o site pode aparecer nos resultados de pesquisa, trazendo novos visitantes e possíveis clientes.
+                    </p>
+                    <p>
+                        Com boas práticas de conteúdo e organização, até mesmo pequenas empresas podem competir por espaço nas buscas e alcançar um público muito maior.
+                    </p>
+
+                    <h2>Um espaço totalmente seu</h2>
+                    <p>
+                      Nas redes sociais, você depende das regras e dos algoritmos das plataformas. Já um site é um espaço totalmente controlado pela sua empresa.  
+                    </p>
+                    <p>
+                        Isso significa que você pode organizar as informações da maneira que quiser, criar páginas específicas para serviços, publicar conteúdos e desenvolver sua marca de forma mais estratégica.
+                    </p>
+                    <p>
+                        Além disso, um site pode crescer junto com o negócio, recebendo novas funcionalidades conforme a empresa evolui.
+                    </p>
+                    <p class="conclusao">
+                        Ter um site deixou de ser um luxo e se tornou uma necessidade para pequenas empresas que desejam crescer no ambiente digital.
+                    </p>
+                    
+                    <p class="conclusao">
+                        Ele aumenta a credibilidade, amplia a visibilidade e cria novas oportunidades de relacionamento com clientes.
+                    </p>
+                    <p class="conclusao">
+                        Mesmo que o negócio seja pequeno, investir em uma presença online própria pode fazer toda a diferença no longo prazo.
+                    </p>
+                </section>
+
+            </article>
+
+            <aside class="sidebar">
+
+                <section class="widget">
+                    <h3>Posts recentes</h3>
+                    <ul>
+                        <li><a href="#">5 estratégias de marketing digital</a></li>
+                        <li><a href="#">Como atrair clientes online</a></li>
+                        <li><a href="#">A importância do branding</a></li>
+                    </ul>
+
+                </section>
+
+                <section class="widget">
+                    <h3>Categorias</h3>
+                    <ul>
+                        <li><a href="#">Marketing</a></li>
+                        <li><a href="#">Empreendedorismo</a></li>
+                        <li><a href="#">Tecnologia</a></li>
+                    </ul>
+                    
+                </section>
+
+            </aside>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 MeuBlog. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+
+<script>
+  const menuToggle = document.getElementById("menu-toggle");
+  const navMenu = document.querySelector(".nav-menu");
+
+  menuToggle.addEventListener("click", () => {
+    menuToggle.classList.toggle("active");
+    navMenu.classList.toggle("active");
+  });
+</script>
+</body>
+</html>
